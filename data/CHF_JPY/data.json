@@ -1542,5 +1542,13 @@
     "timestamp": "2026-12-01T07:02:15.059777Z",
     "status": "OPEN",
     "timestamp_jst": "2026-12-01T16:02:15"
+  },
+  {
+    "symbol": "CHF_JPY",
+    "ask": "190.207",
+    "bid": "190.196",
+    "timestamp": "2026-12-01T07:06:14.516086Z",
+    "status": "OPEN",
+    "timestamp_jst": "2026-12-01T16:06:14"
   }
 ]
