@@ -750,5 +750,13 @@
     "timestamp": "2026-12-03T22:46:13.009782Z",
     "status": "OPEN",
     "timestamp_jst": "2026-12-04T07:46:13"
+  },
+  {
+    "symbol": "USD_JPY",
+    "ask": "160.957",
+    "bid": "160.791",
+    "timestamp": "2026-12-03T22:51:10.387071Z",
+    "status": "OPEN",
+    "timestamp_jst": "2026-12-04T07:51:10"
   }
 ]
