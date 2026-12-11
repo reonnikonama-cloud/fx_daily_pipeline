@@ -1798,5 +1798,13 @@
     "timestamp": "2026-12-11T09:36:02.147388Z",
     "status": "OPEN",
     "timestamp_jst": "2026-12-11T18:36:02"
+  },
+  {
+    "symbol": "AUD_JPY",
+    "ask": "105.14",
+    "bid": "105.133",
+    "timestamp": "2026-12-11T09:41:00.046687Z",
+    "status": "OPEN",
+    "timestamp_jst": "2026-12-11T18:41:00"
   }
 ]
