@@ -790,5 +790,13 @@
     "timestamp": "2026-12-23T23:11:30.581382Z",
     "status": "OPEN",
     "timestamp_jst": "2026-12-24T08:11:30"
+  },
+  {
+    "symbol": "CAD_JPY",
+    "ask": "112.651",
+    "bid": "112.6",
+    "timestamp": "2026-12-23T23:16:19.305234Z",
+    "status": "OPEN",
+    "timestamp_jst": "2026-12-24T08:16:19"
   }
 ]
