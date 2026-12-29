@@ -1286,5 +1286,13 @@
     "timestamp": "2026-12-29T04:26:19.545953Z",
     "status": "OPEN",
     "timestamp_jst": "2026-12-29T13:26:19"
+  },
+  {
+    "symbol": "EUR_USD",
+    "ask": "1.06654",
+    "bid": "1.06649",
+    "timestamp": "2026-12-29T04:31:20.361848Z",
+    "status": "OPEN",
+    "timestamp_jst": "2026-12-29T13:31:20"
   }
 ]
