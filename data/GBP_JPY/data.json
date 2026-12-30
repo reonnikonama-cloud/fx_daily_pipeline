@@ -790,5 +790,13 @@
     "timestamp": "2026-12-30T23:06:11.368878Z",
     "status": "OPEN",
     "timestamp_jst": "2026-12-31T08:06:11"
+  },
+  {
+    "symbol": "GBP_JPY",
+    "ask": "206.281",
+    "bid": "206.222",
+    "timestamp": "2026-12-30T23:11:26.030021Z",
+    "status": "OPEN",
+    "timestamp_jst": "2026-12-31T08:11:26"
   }
 ]
