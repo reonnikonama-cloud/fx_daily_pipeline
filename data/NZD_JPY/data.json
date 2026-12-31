@@ -1286,5 +1286,13 @@
     "timestamp": "2026-12-31T04:11:30.078665Z",
     "status": "OPEN",
     "timestamp_jst": "2026-12-31T13:11:30"
+  },
+  {
+    "symbol": "NZD_JPY",
+    "ask": "86.823",
+    "bid": "86.814",
+    "timestamp": "2026-12-31T04:16:29.003573Z",
+    "status": "OPEN",
+    "timestamp_jst": "2026-12-31T13:16:29"
   }
 ]
